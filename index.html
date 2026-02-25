@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+       <meta charset="UTF-8"/>
+       <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+       <link rel="stylesheet" href="style.css"/>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+       <title>DAILY FEELINGS</title>
+   </head>
+<body>
+
+<h1 class="title">DAILY FEELINGS / CALENDAR</h1>
+
+<section class="container">
+
+    <div class="calendar-container">
+<header>
+    <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+    <h2 id="monthYearOutput">July 2026</h2>
+    <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+</header>
+
+<h3>Daily feelings</h3>
+<div class="weekdays">
+    <p>Sun</p>
+    <p>Mon</p>
+    <p>Tue</p>
+    <p>Wed</p>
+    <p>Thur</p>
+    <p>Fri</p>
+    <p>Sat</p>
+</div>
+
+<div id="daysGrid" class="daysGrid">
+    <p>1</p>
+    <p>2</p>
+    <p>3</p>
+    <p>4</p>
+    <p>5</p>
+    <p>6</p>
+    <p>7</p>
+    <p>8</p>
+    <p>9</p>
+</div>
+    </div>
+
+
+    <div class="feelingsModal">
+
+        <header>
+        <h3>Your feelings today</h3>
+<div class="highlights">
+    <button onclick="highlight('yellow')" style="background:yellow;"></button>
+    <button onclick="highlight('lightgreen')" style="background:lightgreen;"></button>
+    <button onclick="highlight('plum')" style="background:plum;"></button>
+    <button onclick="removeHighlight()" style="background:hotpink;color:white;">X</button>
+</div>
+        </header>
+
+<div class="content">
+    <label class="quest">How you feeling ?</label>
+
+  <div class="input">
+    <div class="feelingInput" id ="feelingInput" contenteditable="true" data-placeholder="write your feelings here"></div>
+</div>
+
+<ul><li id="quote" class="quote" >Be gentle with yourself , you are doing your best!</li></ul>
+<p id="dateOutput"></p>
+</div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
